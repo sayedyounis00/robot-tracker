@@ -1,0 +1,6 @@
+this command to run:::
+/home/sir/miniconda3/envs/tracker-env/bin/python hand_direction.py
+
+this command ti install requirements :::
+/home/sir/miniconda3/envs/tracker-env/bin/pip install -r requirements.txt
+
